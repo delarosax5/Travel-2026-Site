@@ -1,2 +1,2 @@
-# Travel-2026-Site
-Travel Website using ONLY HTML and standard CSS. 
+# Delarosa-Destinations
+Responsive Travel Website concept using only HTML and CSS. Feel free to have a look!
